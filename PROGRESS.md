@@ -9,7 +9,7 @@
 | | 2026-12-02 | Longest Common Prefix | Strings | Easy | Accepted | |
 | | 2026-12-02 | Binary Search | Algorithms | Easy | Accepted | |
 | | 2026-12-02 | Move Zeroes | Arrays | Easy | Accepted | |
-| | Valid Parentheses | Stacks | Easy | Pending | |
+| | 2026-12-02 | Valid Parentheses | Stack | Easy | Accepted | |
 | | Reverse Linked List (Bonus) | Linked Lists | Easy | Pending | |
 
 **Note:** Update the date, status, and time taken after solving each problem.
