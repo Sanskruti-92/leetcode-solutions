@@ -7,7 +7,7 @@
 | | 2026-12-02 | Valid Anagram | Strings | Easy | Accepted | |
 | | 2026-12-02 | Best Time to Buy and Sell Stock | Arrays | Easy | Accepted | |
 | | 2026-12-02 | Longest Common Prefix | Strings | Easy | Accepted | |
-| | Binary Search | Searching | Easy | Pending | |
+| | 2026-12-02 | Binary Search | Algorithms | Easy | Accepted | |
 | | Move Zeroes | Arrays | Easy | Pending | |
 | | Valid Parentheses | Stacks | Easy | Pending | |
 | | Reverse Linked List (Bonus) | Linked Lists | Easy | Pending | |
