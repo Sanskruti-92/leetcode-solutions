@@ -10,6 +10,6 @@
 | | 2026-12-02 | Binary Search | Algorithms | Easy | Accepted | |
 | | 2026-12-02 | Move Zeroes | Arrays | Easy | Accepted | |
 | | 2026-12-02 | Valid Parentheses | Stack | Easy | Accepted | |
-| | Reverse Linked List (Bonus) | Linked Lists | Easy | Pending | |
+| | 2026-12-02 | Reverse Linked List (Bonus) | Linked List | Easy | Accepted | |
 
 **Note:** Update the date, status, and time taken after solving each problem.
