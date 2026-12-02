@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|
 | 2026-12-02 | Two Sum | Arrays | Easy | Accepted | |
 | | 2026-12-02 | Reverse a String | Strings | Easy | Accepted | |
-| | Valid Anagram | Strings | Easy | Pending | |
+| | 2026-12-02 | Valid Anagram | Strings | Easy | Accepted | |
 | | Best Time to Buy and Sell Stock | Arrays | Easy | Pending | |
 | | Longest Common Prefix | Strings | Easy | Pending | |
 | | Binary Search | Searching | Easy | Pending | |
